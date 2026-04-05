@@ -63,47 +63,48 @@
 
 ---
 
-## 3. LG F94V31WHSA (AI Direct Drive + ezDispense)
+## 3. LG F94R31WHSA (AI Direct Drive + ezDispense + TurboWash) 🔍 Boulanger
 
 | Spec | Valeur |
 |------|--------|
-| Prix | À vérifier (non affiché sur LG.com) |
+| Prix | ~649€ (Boulanger) |
 | Capacité | 9 kg |
 | Essorage | 1400 tr/min |
-| Classe énergie | B |
+| Classe énergie | A |
 | WiFi | ✅ ThinQ App |
 | Autodosage | ✅ ezDispense (~35 cycles sans remplissage) |
-| Dimensions | 60 × 85 × 56.5 cm |
-| Bruit essorage | 73 dB (Classe B) |
-| Moteur | AI Direct Drive (sans courroie) |
+| Dimensions | 85 × 60 × 56.5 cm |
+| Bruit essorage | 71 dB (Classe A) |
+| Moteur | Inverter Direct Drive (sans courroie) |
 
 **Points forts :**
-- Moteur Direct Drive (plus fiable, garanti 10 ans)
-- ezDispense : grande capacité du bac (~35 cycles)
-- Vapeur + Add Wash (ajout linge en cours)
-- ThinQ connecté
+- Moteur Direct Drive garanti 10 ans (plus durable que courroie)
+- ezDispense confirmé : jusqu'à 35 cycles sans remplissage
+- **TurboWash 360°** : cycle complet en 39 min (4 jets d'eau)
+- Vapeur anti-allergènes (99.9%)
+- Classe énergie A (meilleure que le F94V31WHSA)
+- 71 dB — aussi silencieux que le Bosch
 
 **Points faibles :**
-- Classe énergie B (moins bien que A)
-- Prix à confirmer
-- Bruit légèrement supérieur
+- ~100€ de plus que le Samsung
+- Pas d'EcoBubble
 
-**Lien :** https://www.lg.com/fr/lavage/lave-linge/f94v31whsa-lave-linge-standards/
+**Lien :** https://www.boulanger.com/ref/1191161
 
 ---
 
 ## Résumé & Recommandation
 
-| Modèle | Prix | WiFi | Autodosage | Énergie | Moteur | Score |
+| Modèle | Prix | WiFi | Autodosage | Énergie | Moteur | Bruit |
 |--------|------|------|------------|---------|--------|-------|
-| **Samsung WW90T534DAW** | ~547€ ✅ | ✅ | ✅ | A | Courroie | ⭐⭐⭐⭐ |
-| Bosch WGG244ASFR | ~800€ ❌ | ❌ | ✅ | A | Induction | ⭐⭐⭐ |
-| LG F94V31WHSA | ? | ✅ | ✅ | B | Direct Drive | ⭐⭐⭐⭐ |
+| **Samsung WW90T534DAW** | ~547€ | ✅ | ✅ | A | Courroie | 72 dB |
+| **LG F94R31WHSA** | ~649€ | ✅ | ✅ ezDispense | A | Direct Drive 10ans | 71 dB |
+| Bosch WGG244ASFR | ~800€ | ❌ | ✅ i-DOS | A | Induction | 71 dB |
 
 ### Verdict
-- **Meilleur rapport qualité/prix → Samsung WW90T534DAW** : connecté, autodosage, vapeur, prix imbattable
-- **Si budget ok et durabilité prioritaire → LG F94V31WHSA** : moteur Direct Drive garanti 10 ans, vérifier le prix
-- **Bosch à éviter ici** : plus cher, pas connecté
+- **Meilleur prix → Samsung WW90T534DAW** : autodosage, connecté, vapeur à ~547€ — imbattable sur le prix
+- **Meilleure durabilité → LG F94R31WHSA** : Direct Drive garanti 10 ans + TurboWash + ezDispense, pour ~100€ de plus
+- **Bosch à éviter** : plus cher et pas connecté
 
 ---
 
